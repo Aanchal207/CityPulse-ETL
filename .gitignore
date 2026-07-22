@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+airflow_venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets / generated data
+data/raw/*
+data/cleaned/*
+
+# Keep directories in Git
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Airflow local files
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Power BI temporary files
+~$*.pbix

@@ -1,0 +1,7 @@
+pandas
+requests
+boto3
+sqlalchemy
+psycopg2-binary
+pyarrow
+apache-airflow
