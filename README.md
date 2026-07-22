@@ -8,6 +8,7 @@ The project demonstrates how raw city complaint data can be extracted, transform
 
 ## Project Architecture
 
+```text
 NYC Open Data API
         |
         v
@@ -19,19 +20,20 @@ Python Transformation
         v
 Data Validation
         |
-        +----------------------+
-        |                      |
-        v                      v
-Cleaned CSV              Parquet Conversion
-        |                      |
-        v                      v
-PostgreSQL               Amazon S3
-        |                      |
-        v                      v
-Power BI              AWS Glue Data Catalog
-                               |
-                               v
+        +---------------------+
+        |                     |
+        v                     v
+Cleaned CSV           Parquet Conversion
+        |                     |
+        v                     v
+PostgreSQL                Amazon S3
+        |                     |
+        v                     v
+Power BI            AWS Glue Data Catalog
+                              |
+                              v
                          Amazon Athena
+
 
 Apache Airflow orchestrates the automated processing workflow:
 
@@ -157,7 +159,9 @@ The DAG is configured for daily scheduling and avoids duplicate PostgreSQL recor
 ## Power BI Dashboard
 
 An interactive Power BI dashboard was developed on top of the processed complaint data.
+### Dashboard Preview
 
+![CityPulse Smart City Complaint Analytics Dashboard](docs/citypulse-dashboard.png)
 ### KPI Metrics
 
 For the 1,000-row development sample:
